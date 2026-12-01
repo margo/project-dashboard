@@ -3368,28 +3368,6 @@
     "source": "twg"
   },
   {
-    "title": "Step 3a: Helm/Kubernetes Deployment Specification Creation",
-    "url": "https://github.com/margo/specification/issues/221",
-    "type": "Feature (TWG)",
-    "release": "PR4",
-    "subIssues": [],
-    "subIssueCount": 0,
-    "hasAssignee": true,
-    "status": "Specification Improvements :SUP",
-    "source": "twg"
-  },
-  {
-    "title": "Step 3c: Vendor/Custom Runtime Deployment Specification Creation",
-    "url": "https://github.com/margo/specification/issues/223",
-    "type": "Feature (TWG)",
-    "release": "PR4",
-    "subIssues": [],
-    "subIssueCount": 0,
-    "hasAssignee": true,
-    "status": "Specification Improvements :SUP",
-    "source": "twg"
-  },
-  {
     "title": "Privileged execution mode and RBAC posture",
     "url": "https://github.com/margo/specification/issues/217",
     "type": "Feature (TWG)",
@@ -3436,17 +3414,6 @@
     "hasAssignee": false,
     "status": "GA1",
     "theme": "Robustness",
-    "source": "twg"
-  },
-  {
-    "title": "Step 3b: Compose/Podman Deployment Specification Creation",
-    "url": "https://github.com/margo/specification/issues/222",
-    "type": "Feature (TWG)",
-    "release": "PR4",
-    "subIssues": [],
-    "subIssueCount": 0,
-    "hasAssignee": false,
-    "status": "GA1",
     "source": "twg"
   },
   {
@@ -4499,6 +4466,39 @@
     "source": "twg"
   },
   {
+    "title": "Step 3a: Helm/Kubernetes Deployment Specification Creation",
+    "url": "https://github.com/margo/specification/issues/221",
+    "type": "Feature (TWG)",
+    "release": "PR4",
+    "subIssues": [],
+    "subIssueCount": 0,
+    "hasAssignee": false,
+    "status": "Specification Improvements :SUP",
+    "source": "twg"
+  },
+  {
+    "title": "Step 3b: Compose/Podman Deployment Specification Creation",
+    "url": "https://github.com/margo/specification/issues/222",
+    "type": "Feature (TWG)",
+    "release": "PR4",
+    "subIssues": [],
+    "subIssueCount": 0,
+    "hasAssignee": false,
+    "status": "Specification Improvements :SUP",
+    "source": "twg"
+  },
+  {
+    "title": "Step 3c: Vendor/Custom Runtime Deployment Specification Creation",
+    "url": "https://github.com/margo/specification/issues/223",
+    "type": "Feature (TWG)",
+    "release": "PR4",
+    "subIssues": [],
+    "subIssueCount": 0,
+    "hasAssignee": false,
+    "status": "Specification Improvements :SUP",
+    "source": "twg"
+  },
+  {
     "title": "Improve Workload Management API to support improved app management (Upgrade/Rollback)",
     "url": "https://github.com/margo/specification/issues/201",
     "type": "Feature (TWG)",
@@ -4629,7 +4629,7 @@
     ],
     "subIssueCount": 1,
     "hasAssignee": true,
-    "status": "SUP Approved",
+    "status": "SUP/PR Completed",
     "source": "twg"
   },
   {
@@ -4648,7 +4648,7 @@
     ],
     "subIssueCount": 1,
     "hasAssignee": true,
-    "status": "SUP Approved",
+    "status": "SUP/PR Completed",
     "source": "twg"
   },
   {
