@@ -3709,7 +3709,7 @@
     "title": "Specification consistency improvement - update once and propagate changes",
     "url": "https://github.com/margo/specification/issues/157",
     "type": "Bug",
-    "release": "PR4",
+    "release": "PR5",
     "subIssues": [
       {
         "title": "Specification has inconsistencies in multiple different places",
@@ -3893,7 +3893,7 @@
     "title": "Define how device-specific parameter values can be provided",
     "url": "https://github.com/margo/specification/issues/141",
     "type": "Feature (TWG)",
-    "release": "PR4",
+    "release": "PR5",
     "subIssues": [
       {
         "title": "SUP Voting - Device Specific Parameter Values",
@@ -4469,10 +4469,10 @@
     "title": "Step 3a: Helm/Kubernetes Deployment Specification Creation",
     "url": "https://github.com/margo/specification/issues/221",
     "type": "Feature (TWG)",
-    "release": "PR4",
+    "release": "PR5",
     "subIssues": [],
     "subIssueCount": 0,
-    "hasAssignee": false,
+    "hasAssignee": true,
     "status": "Specification Improvements :SUP",
     "source": "twg"
   },
@@ -4480,7 +4480,7 @@
     "title": "Step 3b: Compose/Podman Deployment Specification Creation",
     "url": "https://github.com/margo/specification/issues/222",
     "type": "Feature (TWG)",
-    "release": "PR4",
+    "release": "PR5",
     "subIssues": [],
     "subIssueCount": 0,
     "hasAssignee": false,
@@ -4491,7 +4491,7 @@
     "title": "Step 3c: Vendor/Custom Runtime Deployment Specification Creation",
     "url": "https://github.com/margo/specification/issues/223",
     "type": "Feature (TWG)",
-    "release": "PR4",
+    "release": "PR5",
     "subIssues": [],
     "subIssueCount": 0,
     "hasAssignee": false,
