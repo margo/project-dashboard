@@ -3137,14 +3137,13 @@
     "hasAssignee": true,
     "status": "PM - Requirement in Draft",
     "pr1": null,
-    "source": "pm",
-    "linkedFromFeature": true
+    "source": "pm"
   },
   {
     "title": "Define the Margo application image and component signing strategy",
     "url": "https://github.com/margo/specification/issues/138",
     "type": "Feature (TWG)",
-    "release": "PR4",
+    "release": "PR5",
     "subIssues": [
       {
         "title": "Signing app packages ",
@@ -4449,7 +4448,7 @@
     "title": "Define the Margo application image and component signing strategy",
     "url": "https://github.com/margo/specification/issues/138",
     "type": "Feature (TWG)",
-    "release": "PR4",
+    "release": "PR5",
     "subIssues": [
       {
         "title": "Signing app packages ",
