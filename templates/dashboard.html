@@ -1205,13 +1205,13 @@
     ? configThemes.filter(function (t) { return _seenThemes.indexOf(t) !== -1; })
         .concat(_seenThemes.filter(function (t) { return configThemes.indexOf(t) === -1; }))
     : configThemes;
-  var THEME_KEYS = KNOWN_THEMES.concat(['Unassigned']);
+  var THEME_KEYS = KNOWN_THEMES.concat(['General']);
 
   var THEME_CSS = {
     'Trust':       'trust',
     'Flexibility': 'flexibility',
     'Robustness':  'robustness',
-    'Unassigned':  'unassigned',
+    'General':     'unassigned',
   };
 
   /* ------------------------------------------------------------------
@@ -1584,7 +1584,7 @@
     THEME_KEYS.forEach(function (theme) {
       // Filter items for this theme bucket
       var themeItems = tabItems.filter(function (i) {
-        if (theme === 'Unassigned') {
+        if (theme === 'General') {
           return !i.theme || KNOWN_THEMES.indexOf(i.theme) === -1;
         }
         return i.theme === theme;
