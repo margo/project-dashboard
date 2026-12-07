@@ -2410,6 +2410,7 @@
     "hasAssignee": true,
     "status": "PM - Requirement in Draft",
     "pr1": null,
+    "theme": "Trust",
     "source": "pm"
   },
   {
@@ -3296,6 +3297,7 @@
     "subIssueCount": 0,
     "hasAssignee": true,
     "status": "Specification Improvements: Non SUP",
+    "theme": "Robustness",
     "source": "twg"
   },
   {
@@ -3353,6 +3355,7 @@
     "subIssueCount": 0,
     "hasAssignee": true,
     "status": "Specification Improvements :SUP",
+    "theme": "Trust",
     "source": "twg"
   },
   {
@@ -3462,6 +3465,7 @@
     "subIssueCount": 0,
     "hasAssignee": false,
     "status": "GA1",
+    "theme": "Robustness",
     "source": "twg"
   },
   {
@@ -4468,22 +4472,22 @@
     "title": "Step 3a: Helm/Kubernetes Deployment Specification Creation",
     "url": "https://github.com/margo/specification/issues/221",
     "type": "Feature (TWG)",
-    "release": "PR5",
+    "release": "PR4",
     "subIssues": [],
     "subIssueCount": 0,
     "hasAssignee": true,
-    "status": "Specification Improvements :SUP",
+    "status": "SUP/PR Completed",
     "source": "twg"
   },
   {
     "title": "Step 3b: Compose/Podman Deployment Specification Creation",
     "url": "https://github.com/margo/specification/issues/222",
     "type": "Feature (TWG)",
-    "release": "PR5",
+    "release": "PR4",
     "subIssues": [],
     "subIssueCount": 0,
-    "hasAssignee": false,
-    "status": "Specification Improvements :SUP",
+    "hasAssignee": true,
+    "status": "SUP/PR Completed",
     "source": "twg"
   },
   {
@@ -4495,6 +4499,7 @@
     "subIssueCount": 0,
     "hasAssignee": false,
     "status": "Specification Improvements :SUP",
+    "theme": "Flexibility",
     "source": "twg"
   },
   {
@@ -4694,6 +4699,7 @@
     "subIssueCount": 0,
     "hasAssignee": true,
     "status": "Specification Improvements :SUP",
+    "theme": "Trust",
     "source": "twg"
   },
   {
