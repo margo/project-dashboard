@@ -174,8 +174,7 @@
     "hasAssignee": true,
     "status": "TWG - Requirement approved and merged",
     "pr1": null,
-    "source": "pm",
-    "linkedFromFeature": true
+    "source": "pm"
   },
   {
     "title": "Application Package - Define the format for Margo applications to specify device requirements",
@@ -3226,7 +3225,7 @@
     "title": "Define improvements to compose manifest workloads when targeting typical targets(Docker/Podman)",
     "url": "https://github.com/margo/specification/issues/168",
     "type": "Feature (TWG)",
-    "release": "PR4",
+    "release": "PR5",
     "subIssues": [
       {
         "title": "[PlugFest Feedback] - Schneider Electric x Rockwell",
@@ -3280,7 +3279,7 @@
     "title": "Define how Kubernetes edge devices can become targetable via Margo conformant applications",
     "url": "https://github.com/margo/specification/issues/213",
     "type": "Feature (TWG)",
-    "release": "PR4",
+    "release": "PR5",
     "subIssues": [],
     "subIssueCount": 0,
     "hasAssignee": true,
@@ -3395,7 +3394,7 @@
     "title": "Define improvements to compose manifest workloads when targeting typical targets(Docker/Podman)",
     "url": "https://github.com/margo/specification/issues/168",
     "type": "Feature (TWG)",
-    "release": "PR4",
+    "release": "PR5",
     "subIssues": [
       {
         "title": "[PlugFest Feedback] - Schneider Electric x Rockwell",
@@ -4558,7 +4557,7 @@
     "title": "Define how Kubernetes edge devices can become targetable via Margo conformant applications",
     "url": "https://github.com/margo/specification/issues/213",
     "type": "Feature (TWG)",
-    "release": "PR4",
+    "release": "PR5",
     "subIssues": [],
     "subIssueCount": 0,
     "hasAssignee": true,
@@ -4683,7 +4682,7 @@
     "title": "Refine Gateway functionality within specification",
     "url": "https://github.com/margo/specification/issues/234",
     "type": "Feature (TWG)",
-    "release": "PR4",
+    "release": "PR5",
     "subIssues": [],
     "subIssueCount": 0,
     "hasAssignee": true,
@@ -4694,7 +4693,7 @@
     "title": "Address MIAF implementation issues related to Gateway functionality",
     "url": "https://github.com/margo/specification/issues/235",
     "type": "Feature (TWG)",
-    "release": "PR4",
+    "release": "PR5",
     "subIssues": [],
     "subIssueCount": 0,
     "hasAssignee": true,
