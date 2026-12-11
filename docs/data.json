@@ -4711,5 +4711,17 @@
     "hasAssignee": true,
     "status": null,
     "source": "twg"
+  },
+  {
+    "title": "MIAF - Enrollment, Renewal, and Revocation",
+    "url": "https://github.com/margo/specification/issues/245",
+    "type": "Feature (TWG)",
+    "release": "PR5",
+    "subIssues": [],
+    "subIssueCount": 0,
+    "hasAssignee": true,
+    "status": "SUP Approved",
+    "theme": "Trust",
+    "source": "twg"
   }
 ]
