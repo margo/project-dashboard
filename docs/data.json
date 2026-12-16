@@ -174,7 +174,8 @@
     "hasAssignee": true,
     "status": "TWG - Requirement approved and merged",
     "pr1": null,
-    "source": "pm"
+    "source": "pm",
+    "linkedFromFeature": true
   },
   {
     "title": "Application Package - Define the format for Margo applications to specify device requirements",
@@ -1171,7 +1172,8 @@
     "hasAssignee": true,
     "status": "TWG - Requirement approved and merged",
     "pr1": null,
-    "source": "pm"
+    "source": "pm",
+    "linkedFromFeature": true
   },
   {
     "title": "minimal touch onboarding",
@@ -2371,7 +2373,8 @@
     "status": "PM - Requirement in Draft",
     "pr1": null,
     "theme": "Trust",
-    "source": "pm"
+    "source": "pm",
+    "linkedFromFeature": true
   },
   {
     "title": "[PlugFest Feedback] - Rockwell x ZEDEDA",
@@ -3137,7 +3140,8 @@
     "hasAssignee": true,
     "status": "PM - Requirement in Draft",
     "pr1": null,
-    "source": "pm"
+    "source": "pm",
+    "linkedFromFeature": true
   },
   {
     "title": "Define the Margo application image and component signing strategy",
