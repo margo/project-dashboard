@@ -3225,7 +3225,7 @@
     "title": "Define improvements to compose manifest workloads when targeting typical targets(Docker/Podman)",
     "url": "https://github.com/margo/specification/issues/168",
     "type": "Feature (TWG)",
-    "release": "PR5",
+    "release": "Future",
     "subIssues": [
       {
         "title": "[PlugFest Feedback] - Schneider Electric x Rockwell",
@@ -3244,6 +3244,7 @@
     ],
     "subIssueCount": 2,
     "hasAssignee": false,
+    "excluded": true,
     "status": "PM - Requirement in Draft",
     "pr1": null,
     "theme": "Robustness",
@@ -3369,17 +3370,6 @@
     "source": "twg"
   },
   {
-    "title": "Privileged execution mode and RBAC posture",
-    "url": "https://github.com/margo/specification/issues/217",
-    "type": "Feature (TWG)",
-    "release": "PR5",
-    "subIssues": [],
-    "subIssueCount": 0,
-    "hasAssignee": false,
-    "status": "GA1",
-    "source": "twg"
-  },
-  {
     "title": "Multi-tenant, Isolation, and multiple instances per cluster",
     "url": "https://github.com/margo/specification/issues/216",
     "type": "Feature (TWG)",
@@ -3388,83 +3378,6 @@
     "subIssueCount": 0,
     "hasAssignee": false,
     "status": "GA1",
-    "source": "twg"
-  },
-  {
-    "title": "Define improvements to compose manifest workloads when targeting typical targets(Docker/Podman)",
-    "url": "https://github.com/margo/specification/issues/168",
-    "type": "Feature (TWG)",
-    "release": "PR5",
-    "subIssues": [
-      {
-        "title": "[PlugFest Feedback] - Schneider Electric x Rockwell",
-        "url": "https://github.com/margo/plugfest/issues/38",
-        "state": "CLOSED",
-        "number": 38,
-        "issueType": null
-      },
-      {
-        "title": "[PlugFest Feedback] - Hilscher X Red Hat",
-        "url": "https://github.com/margo/plugfest/issues/43",
-        "state": "CLOSED",
-        "number": 43,
-        "issueType": null
-      }
-    ],
-    "subIssueCount": 2,
-    "hasAssignee": false,
-    "status": "GA1",
-    "theme": "Robustness",
-    "source": "twg"
-  },
-  {
-    "title": "Define how developers can deploy and manage Kubernetes operators, and how it impacts the various established system elements in Margo.",
-    "url": "https://github.com/margo/specification/issues/105",
-    "type": "Feature (TWG)",
-    "release": "PR5",
-    "subIssues": [
-      {
-        "title": "Margo & Kubernetes Operator discussion",
-        "url": "https://github.com/margo/specification/issues/41",
-        "state": "OPEN",
-        "number": 41,
-        "issueType": null
-      },
-      {
-        "title": "Wasm integration through Kubernetes operator",
-        "url": "https://github.com/margo/specification/issues/60",
-        "state": "OPEN",
-        "number": 60,
-        "issueType": null
-      }
-    ],
-    "subIssueCount": 2,
-    "hasAssignee": false,
-    "status": "GA1",
-    "source": "twg"
-  },
-  {
-    "title": "Further define how to properly handle namespaces for app deployment",
-    "url": "https://github.com/margo/specification/issues/142",
-    "type": "Feature (TWG)",
-    "release": "PR5",
-    "subIssues": [],
-    "subIssueCount": 0,
-    "hasAssignee": false,
-    "status": "GA1",
-    "theme": "Robustness",
-    "source": "twg"
-  },
-  {
-    "title": "Runtime resource usage and availability reporting",
-    "url": "https://github.com/margo/specification/issues/215",
-    "type": "Feature (TWG)",
-    "release": "PR5",
-    "subIssues": [],
-    "subIssueCount": 0,
-    "hasAssignee": false,
-    "status": "GA1",
-    "theme": "Robustness",
     "source": "twg"
   },
   {
@@ -4578,6 +4491,73 @@
     "source": "twg"
   },
   {
+    "title": "Define improvements to compose manifest workloads when targeting typical targets(Docker/Podman)",
+    "url": "https://github.com/margo/specification/issues/168",
+    "type": "Feature (TWG)",
+    "release": "Future",
+    "subIssues": [
+      {
+        "title": "[PlugFest Feedback] - Schneider Electric x Rockwell",
+        "url": "https://github.com/margo/plugfest/issues/38",
+        "state": "CLOSED",
+        "number": 38,
+        "issueType": null
+      },
+      {
+        "title": "[PlugFest Feedback] - Hilscher X Red Hat",
+        "url": "https://github.com/margo/plugfest/issues/43",
+        "state": "CLOSED",
+        "number": 43,
+        "issueType": null
+      }
+    ],
+    "subIssueCount": 2,
+    "hasAssignee": false,
+    "excluded": true,
+    "status": "Future Items",
+    "theme": "Robustness",
+    "source": "twg"
+  },
+  {
+    "title": "Privileged execution mode and RBAC posture",
+    "url": "https://github.com/margo/specification/issues/217",
+    "type": "Feature (TWG)",
+    "release": "Future",
+    "subIssues": [],
+    "subIssueCount": 0,
+    "hasAssignee": false,
+    "excluded": true,
+    "status": "Future Items",
+    "source": "twg"
+  },
+  {
+    "title": "Define how developers can deploy and manage Kubernetes operators, and how it impacts the various established system elements in Margo.",
+    "url": "https://github.com/margo/specification/issues/105",
+    "type": "Feature (TWG)",
+    "release": "Future",
+    "subIssues": [
+      {
+        "title": "Margo & Kubernetes Operator discussion",
+        "url": "https://github.com/margo/specification/issues/41",
+        "state": "OPEN",
+        "number": 41,
+        "issueType": null
+      },
+      {
+        "title": "Wasm integration through Kubernetes operator",
+        "url": "https://github.com/margo/specification/issues/60",
+        "state": "OPEN",
+        "number": 60,
+        "issueType": null
+      }
+    ],
+    "subIssueCount": 2,
+    "hasAssignee": false,
+    "excluded": true,
+    "status": "Future Items",
+    "source": "twg"
+  },
+  {
     "title": "Remove metadata.name and metadata.namespace fields from Application Deployment",
     "url": "https://github.com/margo/specification/issues/187",
     "type": null,
@@ -4702,6 +4682,30 @@
     "source": "twg"
   },
   {
+    "title": "Further define how to properly handle namespaces for app deployment",
+    "url": "https://github.com/margo/specification/issues/142",
+    "type": "Feature (TWG)",
+    "release": "PR5",
+    "subIssues": [],
+    "subIssueCount": 0,
+    "hasAssignee": true,
+    "status": "Specification Improvements :SUP",
+    "theme": "Robustness",
+    "source": "twg"
+  },
+  {
+    "title": "Runtime resource usage and availability reporting",
+    "url": "https://github.com/margo/specification/issues/215",
+    "type": "Feature (TWG)",
+    "release": "PR5",
+    "subIssues": [],
+    "subIssueCount": 0,
+    "hasAssignee": true,
+    "status": "Specification Improvements :SUP",
+    "theme": "Robustness",
+    "source": "twg"
+  },
+  {
     "title": "[TASK: ] Analysis of changes in WFM, WFM Client & MIS  based on MIAF Credential Provisioning and Acquisition",
     "url": "https://github.com/margo/sandbox/issues/498",
     "type": "Task",
@@ -4709,7 +4713,7 @@
     "subIssues": [],
     "subIssueCount": 0,
     "hasAssignee": true,
-    "status": null,
+    "status": "SUP/PR Completed",
     "source": "twg"
   },
   {
