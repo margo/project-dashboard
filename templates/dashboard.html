@@ -1077,8 +1077,8 @@
       <button class="sub-tab" data-sub-tab="pr1" onclick="switchSubTab('pr1')">PR1 Completed</button>
       <button class="sub-tab" data-sub-tab="pr2" onclick="switchSubTab('pr2')">PR2 Completed</button>
       <button class="sub-tab" data-sub-tab="pr3" onclick="switchSubTab('pr3')">PR3 Completed</button>
-      <button class="sub-tab active" data-sub-tab="pr4" onclick="switchSubTab('pr4')">PR4 In Progress<span class="pr2-info-icon" data-callout="pr2-callout-twg">i</span></button>
-      <button class="sub-tab" data-sub-tab="pr5" onclick="switchSubTab('pr5')">PR5 Next</button>
+      <button class="sub-tab" data-sub-tab="pr4" onclick="switchSubTab('pr4')">PR4 Completed</button>
+      <button class="sub-tab active" data-sub-tab="pr5" onclick="switchSubTab('pr5')">PR5 In Progress<span class="pr2-info-icon" data-callout="pr2-callout-twg">i</span></button>
       <button class="sub-tab" data-sub-tab="ga1" onclick="switchSubTab('ga1')">GA1</button>
       <div class="pr2-info-callout" id="pr2-callout-twg">The collection of features in this Preview Release is providing a real-time snapshot and status of the features being worked on. As Preview Releases are published on fixed milestones, features might be moved to a next preview release, in function of contribution velocity.</div>
     </div>
@@ -1103,8 +1103,8 @@
       <button class="sub-tab" data-sub-tab="pr1" onclick="switchSubTab('pr1')">PR1 Completed</button>
       <button class="sub-tab" data-sub-tab="pr2" onclick="switchSubTab('pr2')">PR2 Completed</button>
       <button class="sub-tab" data-sub-tab="pr3" onclick="switchSubTab('pr3')">PR3 Completed</button>
-      <button class="sub-tab active" data-sub-tab="pr4" onclick="switchSubTab('pr4')">PR4 In Progress<span class="pr2-info-icon" data-callout="pr2-callout-pm">i</span></button>
-      <button class="sub-tab" data-sub-tab="pr5" onclick="switchSubTab('pr5')">PR5 Next</button>
+      <button class="sub-tab" data-sub-tab="pr4" onclick="switchSubTab('pr4')">PR4 Completed</button>
+      <button class="sub-tab active" data-sub-tab="pr5" onclick="switchSubTab('pr5')">PR5 In Progress<span class="pr2-info-icon" data-callout="pr2-callout-pm">i</span></button>
       <button class="sub-tab" data-sub-tab="ga1" onclick="switchSubTab('ga1')">GA1</button>
       <div class="pr2-info-callout" id="pr2-callout-pm">The collection of features in this Preview Release is providing a real-time snapshot and status of the features being worked on. As Preview Releases are published on fixed milestones, features might be moved to a next preview release, in function of contribution velocity.</div>
     </div>
@@ -1227,7 +1227,7 @@
   var DEFAULT_TAB = 0; // TWG Features
 
   /* Sub-tab state — shared across both main tabs */
-  var currentSubTab = 'pr4'; // 'pr1' | 'pr2' | 'pr3' | 'pr4' | 'pr5' | 'ga1' (ga1 = all releases combined)
+  var currentSubTab = 'pr5'; // 'pr1' | 'pr2' | 'pr3' | 'pr4' | 'pr5' | 'ga1' (ga1 = all releases combined)
 
   /* ------------------------------------------------------------------
      Header badges
@@ -1450,10 +1450,10 @@
     if (currentSubTab === 'pr1') return filtered.filter(function (i) { return i.release === 'PR1'; });
     if (currentSubTab === 'pr2') return filtered.filter(function (i) { return i.release === 'PR2'; });
     if (currentSubTab === 'pr3') return filtered.filter(function (i) { return i.release === 'PR3'; });
-    if (currentSubTab === 'pr4') return filtered.filter(function (i) {
-      return i.release === 'PR4' || i.linkedFromFeature === true;
+    if (currentSubTab === 'pr4') return filtered.filter(function (i) { return i.release === 'PR4'; });
+    if (currentSubTab === 'pr5') return filtered.filter(function (i) {
+      return i.release === 'PR5' || i.linkedFromFeature === true;
     });
-    if (currentSubTab === 'pr5') return filtered.filter(function (i) { return i.release === 'PR5'; });
     // 'ga1' — combined view: the full journey to GA1 (PR1 -> PR2 -> PR3 -> PR4 -> PR5 -> GA1).
     return filtered.filter(function (i) {
       return ['PR1', 'PR2', 'PR3', 'PR4', 'PR5', 'GA1'].includes(i.release);
@@ -1508,17 +1508,16 @@
         b.appendChild(icon3); b.appendChild(txt3);
         banner.appendChild(b);
       } else if (currentSubTab === 'pr4') {
-        var b = make('div', 'release-banner pr2-banner');
-        var dot = make('span', 'banner-pulse-dot');
-        var txt = make('span', ''); txt.textContent = 'PR4 \u2014 In Progress \u00b7 Target ' + (meta.nextReleaseDate || '') + ' \u00b7 Showing in-progress items';
-        b.appendChild(dot); b.appendChild(txt);
+        var b = make('div', 'release-banner pr1-banner');
+        var icon4 = make('span', 'banner-icon'); icon4.textContent = '\u2705';
+        var txt4 = make('span', ''); txt4.textContent = 'PR4 \u2014 ' + (meta.releaseDates['PR4'] || 'Released') + ' \u00b7 Showing completed items only';
+        b.appendChild(icon4); b.appendChild(txt4);
         banner.appendChild(b);
       } else if (currentSubTab === 'pr5') {
-        var b = make('div', 'release-banner');
-        b.style.background = '#6A1B9A';
-        var icon5 = make('span', 'banner-icon'); icon5.textContent = '\u23ed';
-        var txt5 = make('span', ''); txt5.textContent = 'PR5 \u2014 Next \u00b7 Target ' + ((meta.releaseDates && meta.releaseDates['PR5']) || '15 Mar 2027') + ' \u00b7 Showing planned items';
-        b.appendChild(icon5); b.appendChild(txt5);
+        var b = make('div', 'release-banner pr2-banner');
+        var dot = make('span', 'banner-pulse-dot');
+        var txt5 = make('span', ''); txt5.textContent = 'PR5 \u2014 In Progress \u00b7 Target ' + (meta.nextReleaseDate || '') + ' \u00b7 Showing in-progress items';
+        b.appendChild(dot); b.appendChild(txt5);
         banner.appendChild(b);
       }
     }
@@ -1758,7 +1757,7 @@
 
     tile.appendChild(body);
 
-    if (item.linkedFromFeature && currentSubTab === 'pr4') {
+    if (item.linkedFromFeature && currentSubTab === 'pr5') {
       var updateBadge = make('span', 'update-badge');
       updateBadge.textContent = 'update in progress';
       tile.appendChild(updateBadge);
