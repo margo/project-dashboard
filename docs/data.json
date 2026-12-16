@@ -4700,7 +4700,7 @@
     "release": "PR5",
     "subIssues": [],
     "subIssueCount": 0,
-    "hasAssignee": true,
+    "hasAssignee": false,
     "status": "Specification Improvements :SUP",
     "theme": "Robustness",
     "source": "twg"
