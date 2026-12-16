@@ -2170,7 +2170,7 @@
     "subIssueCount": 0,
     "hasAssignee": true,
     "excluded": true,
-    "status": "PM - Requirement in Draft",
+    "status": "TWG - Approved Requirements",
     "pr1": null,
     "source": "pm"
   },
@@ -3287,18 +3287,6 @@
     "status": "PM - Requirement in Draft",
     "pr1": null,
     "source": "pm"
-  },
-  {
-    "title": "Define what a WFM does when a configurable parameter is left blank",
-    "url": "https://github.com/margo/specification/issues/214",
-    "type": "Feature (TWG)",
-    "release": "PR4",
-    "subIssues": [],
-    "subIssueCount": 0,
-    "hasAssignee": true,
-    "status": "Specification Improvements: Non SUP",
-    "theme": "Robustness",
-    "source": "twg"
   },
   {
     "title": "Define how the WFM manages OCI credentials within the Margo device.",
@@ -4632,6 +4620,18 @@
     "subIssueCount": 1,
     "hasAssignee": true,
     "status": "SUP/PR Completed",
+    "source": "twg"
+  },
+  {
+    "title": "Define what a WFM does when a configurable parameter is left blank",
+    "url": "https://github.com/margo/specification/issues/214",
+    "type": "Feature (TWG)",
+    "release": "PR4",
+    "subIssues": [],
+    "subIssueCount": 0,
+    "hasAssignee": true,
+    "status": "SUP/PR Completed",
+    "theme": "Robustness",
     "source": "twg"
   },
   {
